@@ -1,0 +1,28 @@
+case=data-too-long result=temINVALID expected=temINVALID status=PASS
+case=data-max-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=fee-rate-over-max result=temINVALID expected=temINVALID status=PASS
+case=fee-rate-max-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=cover-rate-over-max result=temINVALID expected=temINVALID status=PASS
+case=cover-rates-both-zero result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=cover-rates-mismatched-zero result=temINVALID expected=temINVALID status=PASS
+case=modify-fixed-field result=temINVALID expected=temINVALID status=PASS
+case=modify-zero-broker result=temINVALID expected=temINVALID status=PASS
+case=zero-vault result=temINVALID expected=temINVALID status=PASS
+case=vault-missing result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=not-vault-owner result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=broker-missing result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=change-vault-denied result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=not-broker-owner result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=debtmax-below-total result=tecLIMIT_EXCEEDED expected=tecLIMIT_EXCEEDED status=PASS
+case=debtmax-zero-unlimited result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=debtmax-at-total result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=create-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=account-deletion-vault-gone result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=resource-exhaustion-1000-brokers result=1000 expected=1000 status=PASS
+case=resource-exhaustion-reserve-bound result=5 expected=5 status=PASS
+case=manifest-report.md result=30bf2e575895f60c94c40b46af5d09758d34c52ff905a32611c2d8f150636764 expected=30bf2e575895f60c94c40b46af5d09758d34c52ff905a32611c2d8f150636764 status=PASS
+case=manifest-README.md result=fa471900eb149094866149da8e2eb69394dde1f574968bb67df32193c5d2ae6e expected=fa471900eb149094866149da8e2eb69394dde1f574968bb67df32193c5d2ae6e status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=30bf2e575895f60c94c40b46af5d09758d34c52ff905a32611c2d8f150636764 actual=1d9c0243cf924957ef357388ffa6b1262478a32abf04305f61c89d186c07c86b
+cases=25 passed=25
+harness=PASS
